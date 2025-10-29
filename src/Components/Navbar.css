@@ -1,0 +1,153 @@
+/* ================= NAVBAR ================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0b132b;
+  height: 100px;
+  padding: 15px 60px;
+  color: #fff;
+  position: relative;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: 15px;
+}
+
+.navbar-logo {
+  height: 45px;
+  width: 45px;
+  object-fit: contain;
+}
+
+.navbar-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Desktop Menu */
+.navbar-right {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin: 0;
+}
+
+.navbar-right li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  margin-right: 15px;
+}
+
+.navbar-right li a:hover {
+  color: #00b4d8;
+}
+
+.quote-btn {
+  background: #00b4d8;
+  color: #fff !important;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.quote-btn:hover {
+  background: #0096c7;
+  transform: translateY(-2px);
+}
+
+/* Hamburger Menu (Mobile) */
+.hamburger {
+  font-size: 1.8rem;
+  cursor: pointer;
+  display: none;
+  user-select: none;
+  margin-right: 15px;
+}
+
+/* Offcanvas Styles */
+.mobile-menu .offcanvas-header {
+  background: #0b132b;
+  color: white;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mobile-menu .offcanvas-body {
+  background: #0b132b;
+  color: white;
+  padding-top: 30px;
+}
+
+.offcanvas-links {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+}
+
+.offcanvas-links li {
+  margin: 25px 0;
+}
+
+.offcanvas-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.offcanvas-links li a:hover {
+  color: #00b4d8;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .navbar {
+    height: 80px;
+  }
+  .navbar-logo{
+    height: 35px;
+    width: 40px;
+    margin-left: 10px;
+  }
+
+  .navbar-title{
+    font-size: 1.2rem;
+    margin-top: 5px;
+    margin-right: 5px;
+  }
+  
+.offcanvas-header .btn-close {
+  filter: invert(1) brightness(200%);
+  opacity: 1;
+}
+
+  .navbar-right {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .desktop-menu {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .navbar-title {
+    font-size: 1.3rem;
+  }
+}
